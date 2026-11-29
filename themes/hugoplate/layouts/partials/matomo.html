@@ -1,4 +1,5 @@
-{{ if site.Params.matomo.enable }}
+{{/* App deep-link pages carry bean IDs and shared bean data in the URL; they are never tracked. */}}
+{{ if and site.Params.matomo.enable (not .Params.notracking) }}
 <script type="text/javascript">
   var _paq = window._paq = window._paq || [];
   _paq.push(['requireConsent']);

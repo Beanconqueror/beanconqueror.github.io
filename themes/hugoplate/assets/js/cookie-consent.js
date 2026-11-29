@@ -1,3 +1,6 @@
+// Pages without Matomo (notracking) still show the banner; the consent queue must exist there too.
+var _paq = window._paq = window._paq || [];
+
 function setCookie(name, value, days) {
     var expires = "";
     if (days) {

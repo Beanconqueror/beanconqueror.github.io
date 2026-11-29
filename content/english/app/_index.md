@@ -6,6 +6,7 @@ sitemap:
   disable: true
 cascade:
   noindex: true
+  notracking: true
   sitemap:
     disable: true
 ---
