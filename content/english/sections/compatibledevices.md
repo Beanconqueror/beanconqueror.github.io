@@ -17,7 +17,7 @@ supportedscales:
     - "[Decent Scale / Half Decent Scale](https://de.decentespresso.com/decentscale)"
     - "[DiFluid Microbalance](https://digitizefluid.com/pages/microbalance)"
     - "[DiFluid Microbalance Ti](https://digitizefluid.com/products/microbalance-ti)"
-    - "[Eureka Precisa](https://www.espressissimo.de/eureka-digitale-espressowaage) – The old one which came with bluetooth, aswell as the new one which was released with bluetooth again"
+    - "[Eureka Precisa](https://www.espressissimo.de/eureka-digitale-espressowaage) – The old one which came with bluetooth, aswell as the new one which was released with bluetooth again. Note: if the Precisa receives a negative value, the timer stops"
     - "[Solobarista Scale](https://e.tb.cn/h.T8XpZgftFC9NUTl?tk=pHsye1Ju0U9)"
     - "[Felicita Scales](https://www.felicitacoffee.com/PRODUCT/3.html) (Felicita Arc, Felicita Parallel)"
     - "[Hiroia Jimmy](https://www.hiroia.com/pages/jimmy)"
